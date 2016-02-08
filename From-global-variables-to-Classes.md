@@ -5,4 +5,5 @@ To reset the game I can just display a button that calls for a refresh. I would 
 
 ### Option 1: createButton()
 One of the main goals of this project was to acquaint myself with the ways in which JavaScript can access the DOM and manipulate it. The way that the Canvas tutorial built up integration was to have some js built into the index.html file for triggering the main loop and a few other functions.<br>
+
 The challenge then became: could I remove all js from my DOM and instead populate the page with elements created in the code.<br>
