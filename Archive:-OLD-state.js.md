@@ -1,4 +1,6 @@
-This is being saved here as a snapshot of what the original gameState was before refactoring. Tis created a global variable which is not the best approach, apparently. Conventions aside, this file mostly grew a few lines at a time as new features and functions were designed, added, and tested.
+This is being saved here as a snapshot of what the original gameState was before refactoring. This created a global variable which is not the best approach.
+
+Conventions aside, this file mostly grew a few lines at a time as new features were designed, added, and tested. It was good to go over it and separate the functions into more bite-size pieces. It was NOT enjoyable to refactor then find out different browsers would not accept ES6 syntax yet.
 ```javascript
 var gameState = {
     turns: 14,
